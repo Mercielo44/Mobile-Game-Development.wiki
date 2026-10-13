@@ -1,0 +1,2 @@
+## Mind-Mapping
+The first set of ideation I completed was to plot ideas and genres from mobile games I had heard of or played. This then let me pick features that I liked or could use from these games.
