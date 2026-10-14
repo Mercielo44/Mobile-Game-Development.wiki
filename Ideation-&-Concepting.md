@@ -1,6 +1,7 @@
 ## Mind-Mapping
 The first set of ideation I completed was to plot ideas and genres from mobile games I had heard of or played. This then let me pick features that I liked or could use from these games.
 
+<img width="1707" height="900" alt="Mobile Game Ideas" src="https://github.com/user-attachments/assets/7f602348-71e1-4c6c-a3c7-81403f4c0da7" />
 
 
 ## Game Concept, Core Gameplay Loop, Target Platform & Intended Orienation
